@@ -1,1 +1,2 @@
 Basel_Aslan_Cloud_DevOps_Engineer_CV
+[Basel_Aslan_Cloud_DevOps_Engineer_CV.pdf](https://github.com/user-attachments/files/26608404/Basel_Aslan_Cloud_DevOps_Engineer_CV.pdf)
